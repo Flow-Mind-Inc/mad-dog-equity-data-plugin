@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mad-dog-equity-data": {
+      "type": "http",
+      "url": "https://api.mdalpha.ai/mcp"
+    }
+  }
+}

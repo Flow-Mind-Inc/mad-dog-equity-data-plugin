@@ -1,0 +1,17 @@
+{
+  "name": "mad-dog-alpha",
+  "owner": {
+    "name": "Mad Dog Alpha",
+    "url": "https://mdalpha.ai"
+  },
+  "metadata": {
+    "description": "Mad Dog Alpha plugins: source-cited equity data for Claude."
+  },
+  "plugins": [
+    {
+      "name": "mad-dog-equity-data",
+      "source": "./plugins/mad-dog-equity-data",
+      "description": "Source-cited equity data for listed companies in the US, Hong Kong, China, Japan, Europe and other markets: financial statements, SEC filings, earnings call transcripts, analyst estimates and prices."
+    }
+  ]
+}
