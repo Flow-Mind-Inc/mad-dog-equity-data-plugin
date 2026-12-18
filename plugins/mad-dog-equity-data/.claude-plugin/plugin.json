@@ -2,8 +2,20 @@
   "name": "mad-dog-equity-data",
   "version": "0.1.0",
   "description": "Source-cited equity data for listed companies in the US, Hong Kong, China, Japan, Europe and other markets: financial statements, SEC filings, earnings call transcripts, analyst estimates and prices.",
-  "author": { "name": "Mad Dog Alpha", "url": "https://mdalpha.ai" },
+  "author": {
+    "name": "Mad Dog Alpha",
+    "url": "https://mdalpha.ai"
+  },
   "homepage": "https://app.mdalpha.ai/mcp",
   "license": "Proprietary",
-  "keywords": ["finance", "equity", "stocks", "sec-filings", "earnings-calls", "financial-statements"]
+  "keywords": [
+    "finance",
+    "equity",
+    "stocks",
+    "sec-filings",
+    "earnings-calls",
+    "financial-statements"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://mdalpha.ai/policy/privacy-policy"
 }
